@@ -1,20 +1,18 @@
 {
-  "verify_time": "2026-12-07T14:45:13.866802Z",
+  "verify_time": "2026-12-09T17:40:30.295019Z",
   "input": "output/playlist.m3u",
   "input_kind": "local",
   "strict_mode": false,
   "concurrency": 15,
-  "elapsed_seconds": 4.11,
+  "elapsed_seconds": 3.41,
   "total": 48,
-  "playable": 46,
-  "failed": 2,
-  "output": 46,
+  "playable": 48,
+  "failed": 0,
+  "output": 48,
   "by_verify_level": {
-    "segment": 46
+    "segment": 48
   },
-  "failure_reasons": {
-    "分片HTTP404": 2
-  },
+  "failure_reasons": {},
   "channels": [
     {
       "name": "hls",
@@ -23,16 +21,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.203
-    },
-    {
-      "name": "hls",
-      "group": "单测",
-      "url": "http://183.129.255.66:8480/hls/2/index.m3u8",
-      "playable": true,
-      "verify_level": "segment",
-      "reason": "ok",
-      "segment_time": 0.206
+      "segment_time": 0.289
     },
     {
       "name": "hls",
@@ -41,7 +30,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.221
+      "segment_time": 0.296
     },
     {
       "name": "hls",
@@ -50,7 +39,16 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.213
+      "segment_time": 0.249
+    },
+    {
+      "name": "hls",
+      "group": "单测",
+      "url": "http://183.129.255.66:8480/hls/5/index.m3u8",
+      "playable": true,
+      "verify_level": "segment",
+      "reason": "ok",
+      "segment_time": 0.287
     },
     {
       "name": "hls",
@@ -59,7 +57,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.219
+      "segment_time": 0.304
     },
     {
       "name": "hls",
@@ -68,7 +66,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 1.604
+      "segment_time": 0.288
     },
     {
       "name": "hls",
@@ -77,7 +75,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.22
+      "segment_time": 0.293
     },
     {
       "name": "hls",
@@ -86,7 +84,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.792
+      "segment_time": 1.07
     },
     {
       "name": "hls",
@@ -95,7 +93,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.206
+      "segment_time": 0.264
     },
     {
       "name": "hls",
@@ -104,7 +102,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.215
+      "segment_time": 0.301
     },
     {
       "name": "hls",
@@ -113,7 +111,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.216
+      "segment_time": 0.295
     },
     {
       "name": "hls",
@@ -122,7 +120,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.209
+      "segment_time": 0.256
     },
     {
       "name": "hls",
@@ -131,7 +129,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.844
+      "segment_time": 0.257
     },
     {
       "name": "hls",
@@ -140,7 +138,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.224
+      "segment_time": 0.253
     },
     {
       "name": "hls",
@@ -149,7 +147,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.212
+      "segment_time": 0.264
     },
     {
       "name": "hls",
@@ -158,7 +156,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.206
+      "segment_time": 0.239
     },
     {
       "name": "hls",
@@ -167,7 +165,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.211
+      "segment_time": 0.241
     },
     {
       "name": "hls",
@@ -176,7 +174,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.223
+      "segment_time": 0.241
     },
     {
       "name": "hls",
@@ -185,7 +183,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.23
+      "segment_time": 0.261
     },
     {
       "name": "hls",
@@ -194,7 +192,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.208
+      "segment_time": 0.281
     },
     {
       "name": "hls",
@@ -203,7 +201,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.216
+      "segment_time": 0.266
     },
     {
       "name": "hls",
@@ -212,7 +210,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.224
+      "segment_time": 0.257
     },
     {
       "name": "hls",
@@ -221,7 +219,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.86
+      "segment_time": 0.252
     },
     {
       "name": "hls",
@@ -230,7 +228,16 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.236
+      "segment_time": 0.257
+    },
+    {
+      "name": "hls",
+      "group": "单测",
+      "url": "http://183.129.255.66:8480/hls/26/index.m3u8",
+      "playable": true,
+      "verify_level": "segment",
+      "reason": "ok",
+      "segment_time": 0.259
     },
     {
       "name": "hls",
@@ -239,7 +246,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.217
+      "segment_time": 0.25
     },
     {
       "name": "hls",
@@ -248,7 +255,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.218
+      "segment_time": 0.249
     },
     {
       "name": "hls",
@@ -257,7 +264,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.233
+      "segment_time": 0.248
     },
     {
       "name": "hls",
@@ -266,7 +273,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.218
+      "segment_time": 0.263
     },
     {
       "name": "hls",
@@ -275,7 +282,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.223
+      "segment_time": 0.26
     },
     {
       "name": "hls",
@@ -284,7 +291,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.213
+      "segment_time": 0.255
     },
     {
       "name": "hls",
@@ -293,7 +300,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.254
+      "segment_time": 0.248
     },
     {
       "name": "hls",
@@ -302,7 +309,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.245
+      "segment_time": 0.239
     },
     {
       "name": "hls",
@@ -311,7 +318,16 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.217
+      "segment_time": 0.259
+    },
+    {
+      "name": "hls",
+      "group": "单测",
+      "url": "http://183.129.255.66:8480/hls/36/index.m3u8",
+      "playable": true,
+      "verify_level": "segment",
+      "reason": "ok",
+      "segment_time": 0.259
     },
     {
       "name": "hls",
@@ -320,7 +336,16 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.217
+      "segment_time": 0.26
+    },
+    {
+      "name": "hls",
+      "group": "单测",
+      "url": "http://183.129.255.66:8480/hls/38/index.m3u8",
+      "playable": true,
+      "verify_level": "segment",
+      "reason": "ok",
+      "segment_time": 0.285
     },
     {
       "name": "hls",
@@ -329,7 +354,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.239
+      "segment_time": 0.261
     },
     {
       "name": "hls",
@@ -338,7 +363,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.202
+      "segment_time": 0.256
     },
     {
       "name": "hls",
@@ -347,7 +372,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.223
+      "segment_time": 0.275
     },
     {
       "name": "hls",
@@ -356,7 +381,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.246
+      "segment_time": 0.272
     },
     {
       "name": "hls",
@@ -365,7 +390,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.215
+      "segment_time": 0.24
     },
     {
       "name": "hls",
@@ -374,7 +399,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.215
+      "segment_time": 0.271
     },
     {
       "name": "hls",
@@ -383,7 +408,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.23
+      "segment_time": 0.245
     },
     {
       "name": "hls",
@@ -392,7 +417,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.255
+      "segment_time": 0.269
     },
     {
       "name": "hls",
@@ -401,16 +426,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.204
-    },
-    {
-      "name": "hls",
-      "group": "单测",
-      "url": "http://183.129.255.66:8480/hls/48/index.m3u8",
-      "playable": true,
-      "verify_level": "segment",
-      "reason": "ok",
-      "segment_time": 0.255
+      "segment_time": 0.248
     },
     {
       "name": "hls",
@@ -419,7 +435,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.219
+      "segment_time": 0.263
     },
     {
       "name": "hls",
@@ -428,25 +444,7 @@
       "playable": true,
       "verify_level": "segment",
       "reason": "ok",
-      "segment_time": 0.261
-    },
-    {
-      "name": "hls",
-      "group": "单测",
-      "url": "http://183.129.255.66:8480/hls/36/index.m3u8",
-      "playable": false,
-      "verify_level": null,
-      "reason": "分片HTTP404",
-      "segment_time": 0.0
-    },
-    {
-      "name": "hls",
-      "group": "单测",
-      "url": "http://183.129.255.66:8480/hls/38/index.m3u8",
-      "playable": false,
-      "verify_level": null,
-      "reason": "分片HTTP404",
-      "segment_time": 0.0
+      "segment_time": 0.247
     }
   ]
 }
